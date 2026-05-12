@@ -665,98 +665,7 @@ img {
 }
 
 /*=============== FOOTER ===============*/
-.footer{
-  background-color: var(--brown-color);
-  color: var(--white-color);
-}
 
-.footer__container{
-  row-gap: 3rem;
-  padding-block: 3rem 2rem;
-}
-
-.footer__content{
-  display: grid;
-  row-gap: 1.5rem;
-}
-
-.footer__logo{
-  font-size: var(--big-font-size);
-  font-family: var(--second-font);
-  font-weight: var(--font-bold);
-  color: var(--first-color);
-  text-decoration: none;
-}
-
-.footer__description{
-  font-size: var(--normal-font-size);
-  line-height: 1.6;
-}
-
-.footer__email{
-  color: var(--white-color);
-  text-decoration: none;
-  font-size: var(--normal-font-size);
-}
-
-.footer__email:hover{
-  text-decoration: underline;
-}
-
-.footer__title{
-  font-size: var(--h3-font-size);
-  font-weight: var(--font-semi-bold);
-  margin-bottom: 1rem;
-}
-
-.footer__links{
-  display: grid;
-  row-gap: .75rem;
-}
-
-.footer__link{
-  color: var(--white-color);
-  text-decoration: none;
-  font-size: var(--normal-font-size);
-  transition: color .3s;
-}
-
-.footer__link:hover{
-  color: var(--first-color);
-}
-
-.footer__social{
-  display: flex;
-  column-gap: 1rem;
-}
-
-.footer__social-link{
-  width: 40px;
-  height: 40px;
-  background-color: var(--beige-color);
-  color: var(--title-color);
-  border-radius: .5rem;
-  display: grid;
-  place-items: center;
-  font-size: 1.25rem;
-  transition: background-color .3s, color .3s;
-}
-
-.footer__social-link:hover{
-  background-color: var(--first-color);
-  color: var(--white-color);
-}
-
-.footer__copy{
-  border-top: 1px solid var(--beige-color-alt);
-  padding-block: 2rem 1rem;
-  text-align: center;
-}
-
-.footer__copy-text{
-  font-size: var(--small-font-size);
-  color: var(--text-color);
-}
 
 /*=============== SCROLL BAR ===============*/
 
@@ -807,11 +716,6 @@ img {
 @media(width >= 768px){
   .expert__container{
     grid-template-columns: repeat(2, max-content);
-  }
-
-  .footer__container{
-    grid-template-columns: repeat(2, 1fr);
-    column-gap: 3rem;
   }
 }
 
@@ -1019,11 +923,6 @@ img {
   .expert__social{
     flex-direction: column;
     justify-self: flex-end;
-  }
-
-  .footer__container{
-    grid-template-columns: repeat(4, 1fr);
-    column-gap: 2rem;
   }
 
 }
